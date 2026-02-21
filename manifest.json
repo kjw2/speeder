@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Hacker.com Speeder",
+  "version": "1.0",
+  "description": "Adds buttons to speed up interaction on hacker.com.",
+  "content_scripts": [
+    {
+      "matches": ["*://*.hackers.com/*"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ],
+  "action": {
+    "default_title": "Hacker.com Speeder"
+  }
+}
